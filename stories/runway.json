@@ -1,0 +1,14 @@
+{
+  "word": "RUNWAY",
+  "hook": "3 CRORE -> ZERO\nIN 4 MONTHS",
+  "lines": [
+    {"who": "narrator", "text": "Riya raised three crore. Four months later, she was broke."},
+    {"who": "riya", "text": "Wait. Where did all the money go?"},
+    {"who": "mentor", "text": "You burn seventy five lakh a month. That is a runway problem."},
+    {"who": "riya", "text": "Runway? I am building a startup, not an airport!"},
+    {"who": "mentor", "text": "Runway is how many months you survive before cash hits zero. Cash, divided by monthly burn."},
+    {"who": "mentor", "text": "Three crore, divided by seventy five lakh. Four months. Then you take off, or you crash."},
+    {"who": "riya", "text": "So I cut my burn, or I raise before month three."},
+    {"who": "narrator", "text": "Startup word of the day. Runway. Follow for one new word every day."}
+  ]
+}

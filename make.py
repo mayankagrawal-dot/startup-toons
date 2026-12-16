@@ -18,7 +18,7 @@ VOICES = {
     "riya": ("en-IN-NeerjaNeural", "+10%", "+2Hz"),
     "mentor": ("en-IN-PrabhatNeural", "+4%", "-4Hz"),
 }
-FONT = "C:/Windows/Fonts/seguibl.ttf" if os.path.exists("C:/Windows/Fonts/seguibl.ttf") else "DejaVuSans-Bold.ttf"
+FONT = next(f for f in ["C:/Windows/Fonts/seguibl.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "DejaVuSans-Bold.ttf"] if os.path.exists(f) or "/" not in f)
 
 
 def slugify(s):

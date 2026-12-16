@@ -1,0 +1,13 @@
+{
+  "word": "BURN RATE",
+  "hook": "50 LAKH GONE\nIN ONE MONTH",
+  "lines": [
+    {"who": "narrator", "text": "Riya spent fifty lakh in one month. On what? Nobody knew."},
+    {"who": "riya", "text": "Free snacks, a fancy office, and twelve new hires. Totally normal!"},
+    {"who": "mentor", "text": "That is your burn rate. The cash you lose every single month."},
+    {"who": "riya", "text": "Burn? My money is literally on fire?"},
+    {"who": "mentor", "text": "Pretty much. Money going out, minus money coming in. Keep it low until revenue catches up."},
+    {"who": "riya", "text": "Okay. Bye fancy office. Hello chai and plastic chairs."},
+    {"who": "narrator", "text": "Startup word of the day. Burn rate. Follow for one new word every day."}
+  ]
+}

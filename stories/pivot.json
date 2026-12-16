@@ -1,0 +1,13 @@
+{
+  "word": "PIVOT",
+  "hook": "0 CUSTOMERS\nIN 6 MONTHS",
+  "lines": [
+    {"who": "narrator", "text": "Six months. Zero customers. Riya's app was dying."},
+    {"who": "riya", "text": "Nobody wants my dog yoga app. But everyone asks about my chatbot."},
+    {"who": "mentor", "text": "Then pivot. Keep what you learned, change what you sell."},
+    {"who": "riya", "text": "So I am not giving up. I am just turning?"},
+    {"who": "mentor", "text": "Exactly. Slack started as a game. Instagram started as a check in app."},
+    {"who": "riya", "text": "Goodbye dog yoga. Hello chatbot."},
+    {"who": "narrator", "text": "Startup word of the day. Pivot. Follow for one new word every day."}
+  ]
+}

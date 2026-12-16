@@ -27,3 +27,19 @@ python make.py "burn rate"          # no story file? writes one with `claude -p`
 ## Secrets
 
 None needed. If you add an API later, put it in `.env` (already in `.gitignore`).
+
+## Fully automatic: makes AND posts every day
+
+`.github/workflows/daily.yml` runs every day at 9:00 AM IST (and on the "Run workflow" button):
+
+1. takes the next word from `queue.txt`
+2. renders `output/<word>.mp4` with `make.py` and commits it
+3. `post.py` uploads it to **Instagram Reels** (Graph API) and **YouTube Shorts** (Data API v3)
+4. removes the word from the queue
+
+Locally the same thing is one command: `python daily.py`.
+
+Posting keys live only in `.env` (gitignored) or GitHub → Settings → Secrets → Actions:
+`IG_USER_ID`, `IG_ACCESS_TOKEN` (Instagram Business/Creator account) and
+`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` (YouTube upload scope).
+A platform with no keys is skipped, so the video is still made and committed.

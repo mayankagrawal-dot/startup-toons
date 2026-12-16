@@ -1,0 +1,32 @@
+name: Daily Startup Toon
+on:
+  schedule:
+    - cron: "30 3 * * *"   # 9:00 AM IST every day
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  make-and-post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - name: Make video, commit it, then post
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          PUBLIC_VIDEO_BASE: https://raw.githubusercontent.com/${{ github.repository }}/main/
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          WORD=$(head -n1 queue.txt)
+          python make.py "$WORD"
+          git config user.name "startup-toons-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add output stories && git commit -m "Daily toon: $WORD" && git push
+          python daily.py --post-only
+          git add queue.txt && git commit -m "Queue: next word" && git push
